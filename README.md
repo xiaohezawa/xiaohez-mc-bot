@@ -70,11 +70,7 @@ flayerbot/
 ### 2. 安装依赖
 
 ```bash
-# 安装 Node.js 依赖
 npm install mineflayer vec3
-
-# 或使用安装脚本
-chmod +x install.sh && ./install.sh
 ```
 
 ### 3. 配置
