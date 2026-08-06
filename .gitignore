@@ -1,0 +1,11 @@
+botconfig.json
+
+*.log
+debug.log
+
+__pycache__/
+*.pyc
+
+*.bak
+
+storage/
